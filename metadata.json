@@ -1,0 +1,6 @@
+{
+  "name": "Cloudy Starter Kit",
+  "description": "Experience a naturally cleaner alternative! Peace out pesky habits. Hello plant-powered.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
